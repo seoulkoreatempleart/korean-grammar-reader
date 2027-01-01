@@ -6,4 +6,4 @@ Where the content came from: AI generated the grammar patterns. I wrote the Engl
 
 Status: The first 2 of 10 grammar pattern groups are done. The rest will be done hopefully in a few months. 
 
-Website: [(Coming soon...)](https://seoulkoreatempleart.github.io/korean-grammar-reader/)
+Website: https://seoulkoreatempleart.github.io/korean-grammar-reader/
