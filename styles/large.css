@@ -1,0 +1,39 @@
+@media screen and (min-width: 500px) {
+
+    header,
+    main,
+    footer {
+        max-width: 600px;
+        margin: 0 auto;
+    }
+
+    .logo {
+        width: 50px;
+        height: auto;
+
+    }
+
+    #hamburger:hover,
+    [data-grammar]:hover {
+        background-color: rgb(var(--hover));
+    }
+
+    #hamburger:hover {
+        padding: 5px;
+        border-radius: 50px;
+    }
+
+    .mode-button:hover {
+        background-color: rgb(var(--warm-text));
+    }
+
+    .reader-text {
+        padding: 8px 15px;
+
+    }
+
+    article {
+        padding: 3px 15px;
+        margin: 10px;
+    }
+}

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Intermediate Korean grammar reader using vocabulary commonly used in the Church of Jesus Christ of Latter-Day Saints">
+    <meta name="author" content="SI Yoon">
+    <meta name="theme-color" content="#121212">
+    <title>한국어 문법 리더 | Korean Grammar Reader</title>
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/large.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&family=Noto+Serif+KR:wght@200..900&display=swap"
+        rel="stylesheet">
+    <script src="scripts/reader.js" defer></script>
+    <link rel="icon" type="image/png" href="images/blue-icon-100.png" />
+    <link rel="apple-touch-icon" href="images/blue-icon-100.png" />
+    <!-- <link rel="manifest" href="./site.webmanifest" /> -->
+    <!-- href="site.webmanifest" is also a relative path, and browsers treat it the same as ./site.webmanifest for files in the same folder as index.html -->
+</head>
+
+<body>
+    <header>
+        <div class="header-row">
+            <img class="logo" src="images/blue-icon-100.png" alt="blue logo of Seoul Korea Temple Art">
+            <h1>한국어 문법 리더</h1>
+            <button aria-label="menu button" id="hamburger">☰</button>
+        </div>
+        <nav>
+            <div class="slider">
+                <label for="text-size-slider">글자 크기</label>
+                <div class="slider-row">
+                    <span class="size-icon size-small" aria-hidden="true">A</span>
+                    <input type="range" id="text-size-slider" min="15" max="38" value="22" step="1">
+                    <span class="size-icon size-large" aria-hidden="true">A</span>
+                </div>
+            </div>
+            <button class="mode-button" type="button" aria-pressed="false">라이트 모드</button>
+        </nav>
+    </header>
+    <main>
+        <section id="reader-overlay" class="reader" aria-label="Intermediate Korean grammar reader">
+
+            <div id="reader-buttons">
+                <button type="button" class="close-reader" aria-label="Close reader">X</button>
+                <button id="toggle-eng" type="button" aria-pressed="false">영어 숨기기</button>
+            </div>
+            <div class="reader-text">
+                <div id="grammar-content"></div>
+            </div>
+        </section>
+
+        <div class="grammar-groups">
+            <h2>문법 그룹</h2>
+            <button data-grammar="1" type="button">
+                <span class="word-top">원인·결과 </span><span class="separator">·</span>
+                <span class="word-bottom">Reasoning & Cause</span>
+            </button>
+            <button data-grammar="2" type="button">
+                <span class="word-top">비교·대조 </span><span class="separator">·</span>
+                <span class="word-bottom">Comparing & Contrasting</span>
+            </button>
+            <button data-grammar="3" type="button">
+                <span class="word-top">의견·뉘앙스</span><span class="separator">·</span>
+                <span class="word-bottom">Opinions & Nuance</span>
+            </button>
+            <button data-grammar="4" type="button">
+                <span class="word-top">조언·제안</span><span class="separator">·</span>
+                <span class="word-bottom">Advice & Suggestions</span>
+            </button>
+            <button data-grammar="5" type="button">
+                <span class="word-top">변화·추세</span><span class="separator">·</span>
+                <span class="word-bottom">Changes & Trends</span>
+            </button>
+            <button data-grammar="6" type="button">
+                <span class="word-top">문제 해결</span><span class="separator">·</span>
+                <span class="word-bottom">Problem Solving</span>
+            </button>
+            <button data-grammar="7" type="button">
+                <span class="word-top">일상·회고</span><span class="separator">·</span>
+                <span class="word-bottom">Reflections & Experiences</span>
+            </button>
+            <button data-grammar="8" type="button">
+                <span class="word-top">격식·학습</span><span class="separator">·</span>
+                <span class="word-bottom">Formal & Study</span>
+            </button>
+            <button data-grammar="9" type="button">
+                <span class="word-top">감정·공감</span><span class="separator">·</span>
+                <span class="word-bottom">Empathy & Emotion</span>
+            </button>
+            <button data-grammar="10" type="button">
+                <span class="word-top">연결 표현</span><span class="separator">·</span>
+                <span class="word-bottom">TOPIK Connectors</span>
+            </button>
+        </div>
+    </main>
+    <footer>
+        <p id="currentYear"></p>
+    </footer>
+</body>
+
+</html>

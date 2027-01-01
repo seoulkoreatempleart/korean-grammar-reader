@@ -1,0 +1,250 @@
+{
+  "groups": [
+    {
+      "key": "group-1",
+      "title": "Group 1: Reasoning, Cause & Effect",
+      "patterns": [
+        {
+          "expression": "1. ~기 때문에 그래요.",
+          "explanation": "[Verb/Adjective stem] + 기 때문에 (Because of ~) + 그래요 (it is that way)",
+          "sentences": [
+            {
+              "exampleKo": "성신의 도움과 개인적인 계시를 받고 싶기 때문에 그래요.",
+              "exampleEn": "It's because I want the help of the Holy Ghost and receive personal revelation."
+            }
+          ]
+        },
+        {
+          "expression": "2. 그 결과 ~게 되었어요.",
+          "explanation": "그 결과 (As a result) + [Verb stem] + 게 되다 (to end up doing / turn out that)",
+          "sentences": [
+            {
+              "exampleKo": "짜증이 났을 때 성신의 동반을 잃었어요. 그 결과 제 감정을 다스리는 법을 배우게 되었어요.",
+              "exampleEn": "When I became irritable, I lost the companionship of the Holy Ghost. As a result, I learned how to manage my emotions."
+            },
+            {
+              "note": "[more conversational]",
+              "exampleKo": "짜증이 났을 때 성신의 동반을 잃었어요. 그 결과 제 감정을 다스리는 법을 배우게 됐어요.",
+              "exampleEn": "When I became irritable, I lost the companionship of the Holy Ghost. As a result, I learned how to manage my emotions."
+            }
+          ]
+        },
+        {
+          "expression": "3. 영향을 많이 받아요.",
+          "explanation": "[Noun] + 에/에게 영향을 많이 받다 (to be heavily influenced by ~)",
+          "sentences": [
+            {
+              "exampleKo": "저는 하루 종일 예수 그리스도를 생각하는 것에 영향을 많이 받아요.",
+              "exampleEn": "Thinking about Jesus Christ throughout the day greatly influences me."
+            },
+            {
+              "exampleKo": "저는 감사하는 마음에 영향을 많이 받아요.",
+              "exampleEn": "Having a grateful heart greatly influences me."
+            }
+          ]
+        },
+        {
+          "expression": "4. 원인을 찾고 있어요.",
+          "explanation": "[Noun: 원인] + 을/를 찾고 있다 (to be looking for the cause of ~)",
+          "sentences": [
+            {
+              "exampleKo": "왜 영을 못 느끼는지 원인을 찾고 있어요.",
+              "exampleEn": "I am looking for the reason why I feel a loss of the Spirit."
+            }
+          ]
+        },
+        {
+          "expression": "5. 해결 방법을 알아봐요.",
+          "explanation": "[Noun: 해결 방법] + 을/를 알아보다 (to look into a solution)",
+          "sentences": [
+            {
+              "exampleKo": "주님의 도움으로 해결 방법을 알아보고 있어요.",
+              "exampleEn": "I'm looking for a solution with the Lord's help."
+            },
+            {
+              "note": "[more conversational]",
+              "exampleKo": "주님의 도움으로 해결책을 알아보고 있어요.",
+              "exampleEn": "I'm looking for a solution with the Lord's help."
+            }
+          ]
+        },
+        {
+          "expression": "6. ~에 따라 달라져요.",
+          "explanation": "[Noun] + 에 따라 (depending on ~) + 달라지다 (to become different / vary)",
+          "sentences": [
+            {
+              "exampleKo": "우리가 얼마나 잘 견디는지는 우리가 주님께 얼마나 열심히 향하는지에 따라 달라져요.",
+              "exampleEn": "How well we endure depends on how diligently we turn to the Lord."
+            }
+          ]
+        },
+        {
+          "expression": "7. 그럴 수밖에 없어요.",
+          "explanation": "[Verb/Adjective stem] + (으)ㄹ 수밖에 없다 (to have no choice but to ~)",
+          "sentences": [
+            {
+              "exampleKo": "성화가 개인적인 계시를 받는 제 능력을 정말로 향상시켜 준다는 것을 알게 되었을 때, 저는 더 자주 회개할 수밖에 없었어요.",
+              "exampleEn": "When I found that sanctification really improved my ability to receive personal revelation, I could not help but repent more often."
+            },
+            {
+              "note": "[more conversational]",
+              "exampleKo": "성화될수록 개인적인 계시를 더 잘 받을 수 있다는 걸 깨달았을 때, 더 자주 회개할 수밖에 없었어요.",
+              "exampleEn": "When I realized that the more sanctified I became, the better I could receive personal revelation, I couldn't help but repent more often."
+            }
+          ]
+        },
+        {
+          "expression": "8. 우연히 알게 되었어요.",
+          "explanation": "우연히 (by coincidence) + 알게 되다 (to come to know / find out)",
+          "sentences": [
+            {
+              "exampleKo": "다른 사람의 가족 역사 조사를 하다가, 그분의 조상 중 한 분이 제 조상 중 한 분의 장인어른이라는 것을 우연히 알게 되었어요.",
+              "exampleEn": "While doing family history research for someone else, I discovered that one of his ancestors was the father-in-law of one of my ancestors."
+            }
+          ]
+        },
+        {
+          "expression": "9. 자연스럽게 ~게 돼요.",
+          "explanation": "자연스럽게 (naturally) + [Verb stem] + 게 되다 (to end up ~)",
+          "sentences": [
+            {
+              "exampleKo": "제 삶에서 하나님을 첫 번째로 두면서, 자연스럽게 한국 드라마를 안 보게 되었어요.",
+              "exampleEn": "As I put God first in my life, I naturally stopped watching kdramas."
+            }
+          ]
+        },
+        {
+          "expression": "10. 오히려 더 좋아요.",
+          "explanation": "오히려 (on the contrary / rather) + 더 좋다 (to be even better)",
+          "sentences": [
+            {
+              "exampleKo": "시련이 올 때 주님께 더 의지하게 되어서, 오히려 더 좋아요.",
+              "exampleEn": "When trials come, I turn to the Lord more, so on the contrary, it turns out even better."
+            },
+            {
+              "note": "[variation]",
+              "exampleKo": " 시련이 올 때 주님께 더 의지하게 되어서, 오히려 더 감사해요.",
+              "exampleEn": "When trials come, I turn to the Lord more, so on the contrary, I am more grateful."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "group-2",
+      "title": "Group 2: Comparing & Contrasting",
+      "patterns": [
+        {
+          "expression": "1. 반면에 이쪽은 달라요.",
+          "explanation": "[Clause 1] + 는/은/ㄴ 반면에 (on the other hand / whereas) + [Clause 2]",
+          "sentences": [
+            {
+              "exampleKo": "예수 그리스도 없이도 삶이 괜찮을 수 있는 반면에, 그분과 함께하면 훨씬 더 좋아요.",
+              "exampleEn": "Whereas life can be fine without Jesus Christ, it is much better with Him."
+            }
+          ]
+        },
+        {
+          "expression": "2. 비교해 보면 차이가 커요.",
+          "explanation": "[Noun] + 하고/와/과 비교해 보면 (if you compare with ~) + 차이가 크다 (the difference is big)",
+          "sentences": [
+            {
+              "exampleKo": "침례받기 전의 제 삶과 비교해 보면 차이가 커요.",
+              "exampleEn": "Compared to my life before baptism, the difference is huge."
+            }
+          ]
+        },
+        {
+          "expression": "3. 장단점이 분명해요.",
+          "explanation": "장단점 (pros and cons) + 이/가 분명하다 (to be clear/distinct)",
+          "sentences": [
+            {
+              "exampleKo": "어떤 선택의 장단점이 분명하더라도, 여전히 하나님께 인도를 구하며 기도하는 것이 좋아요.",
+              "exampleEn": "Even though the advantages and disadvantages of a choice are clear, it is still good to pray to God for guidance."
+            },
+            {
+              "note": "[more conversational]",
+              "exampleKo": "선택의 장단점이 분명하지만, 그래도 하나님께 인도를 구하며 기도하는 게 좋아요.",
+              "exampleEn": "Even though the advantages and disadvantages of a choice are clear, it is still good to pray to God for guidance."
+            }
+          ]
+        },
+        {
+          "expression": "4. 생각보다 간단하네요.",
+          "explanation": "생각보다 (than expected / thought) + [Adjective] + 네요 (realization/surprise)",
+          "sentences": [
+            {
+              "exampleKo": "성약을 정말로 지키려고 노력해 보니까, 삶이 생각보다 더 기쁘네요.",
+              "exampleEn": "Now that I've really tried to keep my covenants, I find life is more joyful than I thought."
+            }
+          ]
+        },
+        {
+          "expression": "5. 예전과 달리 요즘은요.",
+          "explanation": "[Noun] + 과/와 달리 (unlike ~) + 요즘은요 (these days...)",
+          "sentences": [
+            {
+              "exampleKo": "예전과 달리 요즘은 어떤 상황에서도 기뻐하고 감사하며 예수 그리스도 안에서 소망을 품기로 결심했기 때문에 훨씬 더 행복해요.",
+              "exampleEn": "Unlike in the past, these days I am much happier since I've decided to rejoice, be grateful, and have hope in Jesus Christ, no matter the circumstance."
+            }
+          ]
+        },
+        {
+          "expression": "6. ~에 비해 소중해요.",
+          "explanation": "[Noun] + 에 비해(서) (compared to ~) + 소중하다 (to be precious/valuable)",
+          "sentences": [
+            {
+              "exampleKo": "다른 활동들에 비해 매일 하늘 아버지와 함께하는 시간은 정말 소중해요.",
+              "exampleEn": "Compared to other activities, time each day with Heavenly Father is truly precious."
+            }
+          ]
+        },
+        {
+          "expression": "7. 거의 차이가 없어요.",
+          "explanation": "거의 (almost) + 차이가 없다 (there is no difference)",
+          "sentences": [
+            {
+              "exampleKo": "결과에는 거의 차이가 없었지만, 하나님께서 제 노력을 기뻐하신다고 느꼈어요.",
+              "exampleEn": "Even though there was hardly any difference in the result, I felt God was pleased with my effort."
+            },
+            {
+              "note": "[more conversational]",
+              "exampleKo": "결과에는 거의 차이가 없었지만, 하나님이 제 노력을 기뻐해 주셨다고 느꼈어요.",
+              "exampleEn": "Even though there was hardly any difference in the result, I felt that God was pleased with my effort (and appreciated it)."
+            }
+          ]
+        },
+        {
+          "expression": "8. 둘 다 장점이 있어요.",
+          "explanation": "둘 다 (both) + 장점이 있다 (to have advantages)",
+          "sentences": [
+            {
+              "exampleKo": "안식일을 경전 공부로 보내든 다른 사람들을 섬기며 보내든, 둘 다 장점이 있어요.",
+              "exampleEn": "Whether spending the Sabbath day studying the scriptures or serving others, there is merit in both."
+            }
+          ]
+        },
+        {
+          "expression": "9. 오히려 반대예요.",
+          "explanation": "오히려 (actually / on the contrary) + 반대이다 (to be the opposite)",
+          "sentences": [
+            {
+              "exampleKo": "예수 그리스도를 향한 소망이 제 노력에만 달려 있다고 생각했는데, 오히려 반대예요. 그건 성신의 은사예요.",
+              "exampleEn": "I thought hope in Jesus Christ was something that depended on my own efforts alone, but actually it's the opposite—it's a gift of the Spirit."
+            }
+          ]
+        },
+        {
+          "expression": "10. 그에 비하면 괜찮아요.",
+          "explanation": "그에 비하면 (compared to that) + 괜찮다 (to be fine/okay)",
+          "sentences": [
+            {
+              "exampleKo": "지금 제가 겪고 있는 시련도 힘들지만, 다른 분들이 겪는 시련에 비하면 괜찮아요.",
+              "exampleEn": "My current trial has been difficult, but compared to trials that others go through, it's fine."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

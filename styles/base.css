@@ -1,0 +1,411 @@
+:root {
+
+    --page: 38 38 38;
+    --reader: 28 28 28;
+    --reader-button: 18 18 18;
+    --hover: 105 105 105;
+    --h1-text: 230 230 220;
+    --heading-text: 168 168 168;
+    --accent: 230 238 238;
+    --text: 229 227 220;
+    --warm-text: 240 237 230;
+    --ko-text: 162 170 139;
+    --en-text: 140 140 130;
+
+    --plain-font: "Noto Sans KR", sans-serif;
+    --serif-font: "Noto Serif KR", serif;
+}
+
+body.light-mode {
+    --page: 228 228 228;
+    --reader: 235 235 235;
+    --reader-button: 245 245 245;
+    --hover: 195 215 175;
+    --h1-text: 74 74 74;
+    --heading-text: 53 53 53;
+    --accent: 193 140 144;
+    --text: 100 97 100;
+    --warm-text: 110 107 110;
+    --ko-text: 105 138 105;
+    --en-text: 173 120 126;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(var(--page));
+}
+
+header,
+footer {
+    margin: 5px auto;
+    background-color: rgb(var(--reader));
+}
+
+header {
+    position: relative;
+}
+
+.header-row {
+    display: grid;
+    grid-template-columns: 1fr 5fr 1fr;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+main {
+    text-align: center;
+    border-radius: 5px;
+    background-color: rgb(var(--page));
+}
+
+.logo {
+    width: 40px;
+    height: auto;
+    justify-self: flex-start;
+    padding: 5px;
+    border-radius: 20%;
+    object-fit: cover;
+}
+
+h1 {
+    color: rgb(var(--h1-text));
+    font-size: 1.3rem;
+    font-family: var(--serif-font);
+    display: inline;
+    text-align: center;
+    min-width: 200px;
+    padding: 5px;
+}
+
+#hamburger {
+    background: transparent;
+    border: none;
+    padding: 0 5px;
+    margin: 5px;
+    color: rgb(var(--warm-text));
+    font-weight: 900;
+    justify-self: flex-end;
+}
+
+#hamburger:active {
+    padding: 5px;
+    border-radius: 50px;
+    background-color: rgb(var(--hover));
+}
+
+nav {
+    display: none;
+}
+
+nav.open {
+    position: absolute;
+    top: 100%;
+    /* top: 100% puts the top of <nav> right at the bottom edge of <header>—so the dropdown starts immediately
+    below the header bar instead of overlapping it */
+    right: 10px;
+    /* Without right: 0; or right: 10px;, an position: absolute element defaults
+     to the left edge of its positioned parent (<header>) */
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(var(--page)/.8);
+    padding: 5px;
+    margin-bottom: 3px;
+    justify-content: center;
+    z-index: 50;
+}
+
+nav a {
+    padding: 5px;
+    margin: 5px;
+    text-decoration: none;
+    color: rgb(var(--text));
+}
+
+nav,
+footer {
+    font-family: var(--plain-font);
+}
+
+label[for="text-size-slider"],
+.size-small,
+.size-large {
+    color: rgb(var(--text));
+}
+
+.slider {
+    padding: 5px;
+    margin: 5px;
+}
+
+label[for="text-size-slider"] {
+    font-size: 15px;
+}
+
+input[type="range"] {
+    flex: 1;
+    accent-color: rgb(var(--warm-text));
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+.size-small {
+    font-size: 18px;
+}
+
+.size-large {
+    font-size: 25px;
+}
+
+h2 {
+    font-size: .8em;
+    font-family: var(--serif-font);
+    margin: 3px 15px 0;
+    padding: 10px 0 0;
+    text-align: left;
+    width: 325px;
+    color: rgb(var(--h1-text));
+    padding: 10px 2px 0;
+}
+
+.grammar-groups {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(355px, 1fr));
+    justify-items: center;
+    grid-gap: 10px;
+    font-size: .8em;
+    margin: 5px 0;
+    padding: 0 0 7px;
+    background-color: rgb(var(--reader));
+    /* outline: 2px solid lime; */
+}
+
+/* Why CSS often omits button (and when it adds it) Omitting it ([data-grammar]): Keeps selectors short and reusable if you style grammar chips/cards across different tags. Adding it (button[data-grammar]): In CSS,
+tag names increase specificity (a type selector + attribute selector beats a bare attribute selector). If a base rule like button { ... } or a reset is fighting your styles, button[data-grammar] can win without !important. */
+[data-grammar] {
+    display: flex;
+    flex-direction: row;
+    width: 325px;
+    height: auto;
+    justify-content: left;
+    align-items: baseline;
+    border-radius: 10px;
+    background-color: rgb(var(--reader-button));
+    color: rgb(var(--text));
+    box-shadow: none;
+    appearance: none;
+    border: none;
+    transition: transform .12s ease;
+    /* outline: 2px solid lime; */
+}
+
+[data-grammar]:active {
+    transform: translateY(2px) scale(0.99);
+    background: rgb(var(--hover));
+}
+
+.separator {
+    font-weight: 800;
+    vertical-align: middle;
+}
+
+.word-bottom {
+    font-size: 1em;
+    padding: 5px 20px 0px;
+    text-align: left;
+}
+
+.word-top {
+    font-family: var(--serif-font);
+    font-size: 1.15em;
+    padding: 2px 22px 4px;
+    text-align: left;
+}
+
+.mode-button {
+    background-color: rgb(var(--heading-text));
+    font-weight: 600;
+    border: none;
+    border-radius: 5px;
+    color: rgb(var(--page));
+}
+
+.mode-button:active {
+    background-color: rgb(var(--warm-text));
+}
+
+.mode-button:active {
+    transform: translateY(1px) scale(.98);
+}
+
+.mode-button:focus-visible {
+    background-color: rgb(var(--h1-text));
+}
+
+.reader {
+    position: fixed;
+    inset: 3.4rem .5rem 0 .5rem;
+    overflow-y: auto;
+    background-color: rgb(var(--reader));
+    color: rgb(var(--text));
+    border-radius: 8px;
+    outline: thin solid rgb(var(--en-text));
+    z-index: 40;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+    /* a function that moves an HTML element vertically along the Y-axis without affecting the layout of surrounding elements. */
+    pointer-events: none;
+    transition: opacity 0.25s ease-out, transform 0.25s ease-out, visibility 0.25s;
+    /* opacity: Fades the reader from 0 to 1 (starts fast, settles gently).
+    transform: Glides the reader from translateY(20px) to translateY(0).
+    visibility: Keeps it eligible to be seen during the fade window instead of snapping off at 0ms.
+    ease-out is a timing function that starts fast and slows down smoothly toward the end. */
+}
+
+/* Open state: visible, in place, clickable */
+/* Note: need .is-open Without the dot, CSS looks for an <is-open>child tag inside .reader, not the .is-open class on <section class="reader is-open"> */
+.reader.is-open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    pointer-events: auto;
+    /* the default CSS value that lets an element respond normally to mouse, touch, and stylus interactions */
+}
+
+.close-reader {
+    position: sticky;
+    top: 8px;
+    left: 6px;
+    display: block;
+    background-color: rgb(var(--page));
+    border: none;
+    padding: 3px;
+    border-radius: 40%;
+    color: rgb(var(--accent));
+    font-weight: 700;
+    cursor: pointer;
+    width: 20px;
+    height: 25px;
+    font-size: 1em;
+    z-index: 45;
+}
+
+.close-reader:hover,
+.close-reader:focus-visible,
+#toggle-eng:hover,
+#toggle-eng:focus-visible {
+    background-color: rgb(var(--hover));
+}
+
+.reader-text {
+    text-align: left;
+    padding: 8px 5px;
+    overflow-wrap: anywhere;
+}
+
+#reader-buttons {
+    position: sticky;
+    display: flex;
+    top: 0;
+    /* NEED THIS! top: 0 is what activates position: sticky*/
+    gap: 0.5rem;
+    /* transition: opacity 0.25s ease-out, transform 0.25s ease-out, visibility 0.25s; */
+}
+
+body.hide-eng .en {
+    /* an element with class en that is somewhere inside a body with class hide-eng */
+    /* the space works because it matches the page's structure: hide-eng is on an outer element (body), and en is on elements nested inside it. */
+    /* hides the English text inside the reader  */
+    display: none;
+}
+
+#toggle-eng {
+    /* styles the button */
+    border: none;
+    background-color: rgb(var(--hover));
+    color: rgb(var(--accent));
+    font-weight: 810;
+    cursor: pointer;
+    text-align: center;
+    border-radius: 8px;
+    /* padding: 5px; */
+    padding: .18rem .75rem;
+    margin: 7px;
+    cursor: pointer;
+    transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+#toggle-eng:active {
+    transform: translateY(2px) scale(0.98);
+}
+
+#toggle-eng[aria-pressed="true"] {
+    /* Optional: visual cue when active (matches aria-pressed="true") */
+    opacity: .8;
+}
+
+article {
+    text-align: left;
+    padding: 3px 5px;
+    margin: 10px;
+}
+
+#grammar-content h2 {
+    /* width: 100%; */
+    width: auto;
+    font-size: .8em;
+    margin-top: 0;
+}
+
+#grammar-content h3 {
+    font-size: 1em;
+}
+
+.expr {
+    color: rgb(var(--text));
+}
+
+.explan {
+    color: rgb(var(--warm-text));
+    font-size: .8em;
+}
+
+.note {
+    font-family: var(--plain-font);
+    color: rgb(var(--warm-text));
+    font-size: .6em;
+    font-weight: 300;
+    margin-right: 5px;
+}
+
+.ko {
+    color: rgb(var(--ko-text));
+    font-weight: 600;
+    font-size: 1em;
+    padding: 4px 5px 2px;
+    font-family: var(--serif-font);
+}
+
+
+.en {
+    color: rgb(var(--en-text));
+    font-size: .8em;
+    font-weight: 300;
+    padding: 1px 5px 7px;
+}
+
+
+footer {
+    padding: 7px;
+    text-align: center;
+}
+
+#currentYear {
+    color: rgb(var(--heading-text));
+    font-size: 10px;
+}
